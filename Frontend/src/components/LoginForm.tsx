@@ -159,10 +159,15 @@ const LoginForm = () => {
                   />
                 </Box>
 
-                <Box height={"100%"}>
+                <Box height={"80px"} width={"110px"}>
                   <ProfilePic
                     color={selectedColor}
-                    emoji={emojiImages[selectedEmoji]}
+                    emoji={emojiImages[selectedEmoji || "monkey"]}
+                    emojiWidth="50px"
+                    emojiHeight="50px"
+                    padding="10px"
+                    height="100%"
+                    width="100%"
                   />
                 </Box>
               </Box>

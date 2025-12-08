@@ -10,7 +10,7 @@ const HomePage = () => {
     <GridItem textAlign={"center"}>
       <Box className={style.container}>
         <Box margin-left="-20px" className={style.box1}>
-          <Grid templateColumns="repeat(3, 0fr)" gap="7" margin={"3px 18%"}>
+          <Grid templateColumns="repeat(3, 0fr)" gap="7" margin={"3px 14%"}>
             <ProfilePic color="#269D28" emoji={monkey} />
             <ProfilePic color="#0079C4" emoji={unicorn} />
             <ProfilePic color="#5933BA" emoji={dolphin} />
